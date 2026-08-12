@@ -1,0 +1,11 @@
+export { AboutSection } from "./about-section";
+export { BrandDnaSection } from "./brand-dna-section";
+export { ContactSection } from "./contact-section";
+export { FeaturedFabricsSection } from "./featured-fabrics-section";
+export { HomeHighlightsSection } from "./home-highlights-section";
+export { InnovationShowcaseSection } from "./innovation-showcase-section";
+export { PortalB2BSection } from "./portal-b2b-section";
+export { ProcessSection } from "./process-section";
+export { ProjectsSection } from "./projects-section";
+export { ProductsSection } from "./fabrics-section";
+export { ServicesSection } from "./services-section";
